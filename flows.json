@@ -324,7 +324,7 @@
                 "cols": "12"
             }
         ],
-        "order": 3,
+        "order": 5,
         "className": "",
         "visible": "true",
         "disabled": "false"
@@ -360,7 +360,7 @@
                 "cols": "12"
             }
         ],
-        "order": 2,
+        "order": 6,
         "className": "",
         "visible": "true",
         "disabled": "false"
@@ -476,6 +476,198 @@
         "type": "ui-group",
         "name": "Group Name",
         "page": "20aa9403c4b1a228",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "5c5eacf7e99032e1",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "b51cadee20d669bb",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "cf7d5322f7cbe3cb",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 4,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "675e908923e2f9c0",
+        "type": "ui-page",
+        "name": "Page 2",
+        "ui": "b51cadee20d669bb",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "a105e8c1e1174e83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "990203257e371e7f",
+        "type": "ui-page",
+        "name": "Page 3",
+        "ui": "b51cadee20d669bb",
+        "path": "/page3",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "cf7d5322f7cbe3cb",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "53691f745ffc8e6d",
+        "type": "ui-group",
+        "name": "Group 2",
+        "page": "5c5eacf7e99032e1",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "27552843d8983731",
+        "type": "ui-group",
+        "name": "Group 3",
+        "page": "5c5eacf7e99032e1",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "bbe9a5f4e0b49867",
+        "type": "ui-group",
+        "name": "Group 4",
+        "page": "5c5eacf7e99032e1",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "5e64d1d364ed8407",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "5c5eacf7e99032e1",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": true,
+        "disabled": false,
+        "groupType": "default"
+    },
+    {
+        "id": "1e6360b263d7eb29",
+        "type": "ui-group",
+        "name": "Group1",
+        "page": "675e908923e2f9c0",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "70df2f45f43b52d8",
+        "type": "ui-group",
+        "name": "Group Name",
+        "page": "990203257e371e7f",
         "width": 6,
         "height": 1,
         "order": 1,
